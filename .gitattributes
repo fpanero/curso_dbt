@@ -1,0 +1,3 @@
+# GitHub cuenta los .sql como "datos" y no los muestra en el reparto de lenguajes.
+# En un proyecto dbt el SQL es el código principal, así que lo hacemos visible.
+*.sql linguist-detectable=true linguist-language=SQL
